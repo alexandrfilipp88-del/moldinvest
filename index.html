@@ -677,6 +677,11 @@ function stockReturn(s) {
   return ((value - cost + div) / cost) * 100;
 }
 
+function formatBondDate(value) {
+  const match = typeof value === "string" && /^(\d{4}) (\d{2}) (\d{2})$/.exec(value);
+  return match ? `${match[1].slice(-2)}/${match[2]}/${match[3]}` : value || "-";
+}
+
 function renderPortfolio() {
   const dict = DICTIONARIES[currentLang].portfolio;
   const updatedAt = portfolioData.updatedAt;
@@ -740,8 +745,8 @@ function renderPortfolio() {
           <td class="px-4 py-3 text-right">${b.quantity}</td>
           <td class="px-4 py-3 text-right">${fmtTableAmount(b.invested)}</td>
           <td class="px-4 py-3 text-right">${fmtOptionalRatioPct(b.yield)}</td>
-          <td class="px-4 py-3">${b.issued}</td>
-          <td class="px-4 py-3">${b.maturity}</td>
+          <td class="px-4 py-3 whitespace-nowrap">${formatBondDate(b.issued)}</td>
+          <td class="px-4 py-3 whitespace-nowrap">${formatBondDate(b.maturity)}</td>
           <td class="px-4 py-3 text-right">${b.days}</td>
           <td class="px-4 py-3 text-right">${typeof b.interest === "number" ? fmtTableAmount(b.interest) : b.interest || "-"}</td>
           <td class="px-4 py-3 text-right">${b.sold ?? "-"}</td>
