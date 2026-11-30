@@ -132,6 +132,9 @@
                   <th class="px-4 py-3 font-semibold" data-i18n="portfolio.columns.maturity"></th>
                   <th class="px-4 py-3 font-semibold text-right" data-i18n="portfolio.columns.days"></th>
                   <th class="px-4 py-3 font-semibold text-right" data-i18n="portfolio.columns.interest"></th>
+                  <th class="px-4 py-3 font-semibold text-right" data-i18n="portfolio.columns.sold"></th>
+                  <th class="px-4 py-3 font-semibold text-right" data-i18n="portfolio.columns.profitLoss"></th>
+                  <th class="px-4 py-3 font-semibold text-right" data-i18n="portfolio.columns.profitLossYield"></th>
                 </tr>
               </thead>
               <tbody id="bonds-tbody"></tbody>
@@ -392,7 +395,7 @@ ro: {
   portfolio: {
     title: "Portofoliul Public Moldinvest", updatedPrefix: "Date actualizate la", updatedUnavailable: "Data actualizării nu este disponibilă", scrollHint: "← Glisați orizontal pentru a vedea toate coloanele →",
     kpi: { totalValue: "Valoare Totală Portofoliu", netPassiveIncome: "Venit pasiv net", avgYield: "Randament Mediu Ponderat" },
-    columns: { ticker: "Simbol", exchange: "Bursă", country: "Țară", quantity: "Cantitate", avgPrice: "Preț mediu (MDL)", invested: "Investit (MDL)", commission: "Comision (MDL)", cost: "Cost (MDL)", divGross: "Dividende brute (MDL)", divTaxes: "Impozit pe dividende (MDL)", divNet: "Dividende nete (MDL)", divYield: "Randament (%)", code: "Cod", price: "Preț (MDL)", yield: "Randament (%)", issued: "Emis la", maturity: "Scadență", days: "Zile", interest: "Dobândă (MDL)", sold: "Vândut cu (MDL)", profitLoss: "P/L (MDL)" },
+    columns: { ticker: "Simbol", exchange: "Bursă", country: "Țară", quantity: "Cantitate", avgPrice: "Preț mediu (MDL)", invested: "Investit (MDL)", commission: "Comision (MDL)", cost: "Cost (MDL)", divGross: "Dividende brute (MDL)", divTaxes: "Impozit pe dividende (MDL)", divNet: "Dividende nete (MDL)", divYield: "Randament (%)", code: "Cod", price: "Preț (MDL)", yield: "Randament (%)", issued: "Emis la", maturity: "Scadență", days: "Zile", interest: "Dobândă (MDL)", sold: "Vândut cu (MDL)", profitLoss: "P/L (MDL)", profitLossYield: "Randament P/L (%)" },
     tier1: { title: "Acțiuni din Republica Moldova", company: "Compania", shares: "Nr. Acțiuni", avgPrice: "Preț Mediu (MDL)", currentPrice: "Preț Curent (MDL)", totalValue: "Valoare Totală (MDL)", dividends: "Dividende Încasate (MDL)", totalReturn: "Randament Total (%)" },
     tier2: { title: "Obligațiuni de Stat", issue: "Emisiune / Maturitate", invested: "Suma Investită (MDL)", couponRate: "Rata Cuponului (%)", frequency: "Frecvență Plată", couponReceived: "Cupon Încasat (MDL)", projectedIncome: "Proiecție Venit Anual (MDL)" },
     empty: "Nu există date de portofoliu încărcate momentan."
@@ -488,7 +491,7 @@ ru: {
   portfolio: {
     title: "Публичный портфель Moldinvest", updatedPrefix: "Данные обновлены", updatedUnavailable: "Дата обновления недоступна", scrollHint: "← Прокрутите таблицу по горизонтали, чтобы увидеть все столбцы →",
     kpi: { totalValue: "Общая стоимость портфеля", netPassiveIncome: "Чистый пассивный доход", avgYield: "Средневзвешенная доходность" },
-    columns: { ticker: "Тикер", exchange: "Биржа", country: "Страна", quantity: "Количество", avgPrice: "Средняя цена (MDL)", invested: "Инвестировано (MDL)", commission: "Комиссия (MDL)", cost: "Затраты (MDL)", divGross: "Дивиденды брутто (MDL)", divTaxes: "Налог на дивиденды (MDL)", divNet: "Дивиденды нетто (MDL)", divYield: "Доходность (%)", code: "Код", price: "Цена (MDL)", yield: "Доходность (%)", issued: "Дата выпуска", maturity: "Погашение", days: "Дней", interest: "Проценты (MDL)", sold: "Продано за (MDL)", profitLoss: "П/У (MDL)" },
+    columns: { ticker: "Тикер", exchange: "Биржа", country: "Страна", quantity: "Количество", avgPrice: "Средняя цена (MDL)", invested: "Инвестировано (MDL)", commission: "Комиссия (MDL)", cost: "Затраты (MDL)", divGross: "Дивиденды брутто (MDL)", divTaxes: "Налог на дивиденды (MDL)", divNet: "Дивиденды нетто (MDL)", divYield: "Доходность (%)", code: "Код", price: "Цена (MDL)", yield: "Доходность (%)", issued: "Дата выпуска", maturity: "Погашение", days: "Дней", interest: "Проценты (MDL)", sold: "Продано за (MDL)", profitLoss: "П/У (MDL)", profitLossYield: "Доходность П/У (%)" },
     tier1: { title: "Акции Молдовы", company: "Компания", shares: "Кол-во Акций", avgPrice: "Средняя Цена (MDL)", currentPrice: "Текущая Цена (MDL)", totalValue: "Общая Стоимость (MDL)", dividends: "Полученные Дивиденды (MDL)", totalReturn: "Общая Доходность (%)" },
     tier2: { title: "Государственные облигации", issue: "Выпуск / Погашение", invested: "Инвестированная Сумма (MDL)", couponRate: "Купонная Ставка (%)", frequency: "Периодичность Выплат", couponReceived: "Полученный Купон (MDL)", projectedIncome: "Прогноз Годового Дохода (MDL)" },
     empty: "Данные портфеля пока не загружены."
@@ -541,7 +544,6 @@ ru: {
 let currentLang = "ro";
 const NUMBER_LOCALES = { ro: "ro-MD", ru: "ru-MD" };
 let portfolioData = { stocks: [], bonds: [] };
-const NET_PASSIVE_INCOME = 4789.68;
 let investmentChart = null;
 
 function get(obj, path) {
@@ -559,6 +561,16 @@ function fmtPct(v) {
 }
 function fmtRatioPct(v) {
   return ((Number(v) || 0) * 100).toLocaleString(NUMBER_LOCALES[currentLang], { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + "%";
+}
+function fmtOptionalRatioPct(v) {
+  return v === null || v === undefined || v === "" ? "—" : fmtRatioPct(v);
+}
+function portfolioInvestedTotal() {
+  return [...(portfolioData.stocks || []), ...(portfolioData.bonds || [])]
+    .reduce((sum, item) => sum + (Number(item.invested) || 0), 0);
+}
+function bondsInterestTotal() {
+  return (portfolioData.bonds || []).reduce((sum, bond) => sum + (Number(bond.interest) || 0), 0);
 }
 
 function renderLangSwitch() {
@@ -696,7 +708,9 @@ function renderPortfolio() {
   }
   const kpi = computeKpis();
   document.getElementById("kpi-total").textContent = fmtMDL(kpi.totalValue);
-  document.getElementById("kpi-income").textContent = fmtMDL(NET_PASSIVE_INCOME);
+  const netPassiveIncome = (portfolioData.stocks || []).reduce((sum, stock) => sum + (Number(stock.divNet) || 0), 0)
+    + bondsInterestTotal();
+  document.getElementById("kpi-income").textContent = fmtMDL(netPassiveIncome);
   document.getElementById("kpi-yield").textContent = fmtPct(kpi.avgYield);
 
   const stocks = portfolioData.stocks || [];
@@ -723,7 +737,7 @@ function renderPortfolio() {
   const bonds = portfolioData.bonds || [];
   const bondsBody = document.getElementById("bonds-tbody");
   bondsBody.innerHTML = bonds.length === 0
-    ? `<tr><td colspan="12" class="px-4 py-6 text-center text-slate-400">${dict.empty}</td></tr>`
+    ? `<tr><td colspan="13" class="px-4 py-6 text-center text-slate-400">${dict.empty}</td></tr>`
     : bonds.map(b => {
         return `<tr class="border-t border-slate-100 hover:bg-slate-50">
           <td class="px-4 py-3 font-medium text-navy">${b.code}</td>
@@ -731,11 +745,14 @@ function renderPortfolio() {
           <td class="px-4 py-3 text-right">${fmtTableAmount(b.price)}</td>
           <td class="px-4 py-3 text-right">${b.quantity}</td>
           <td class="px-4 py-3 text-right">${fmtTableAmount(b.invested)}</td>
-          <td class="px-4 py-3 text-right">${fmtRatioPct(b.yield)}</td>
+          <td class="px-4 py-3 text-right">${fmtOptionalRatioPct(b.yield)}</td>
           <td class="px-4 py-3">${b.issued}</td>
           <td class="px-4 py-3">${b.maturity}</td>
           <td class="px-4 py-3 text-right">${b.days}</td>
           <td class="px-4 py-3 text-right">${typeof b.interest === "number" ? fmtTableAmount(b.interest) : b.interest || "-"}</td>
+          <td class="px-4 py-3 text-right">${b.sold ?? "-"}</td>
+          <td class="px-4 py-3 text-right">${b.profitLoss ?? "-"}</td>
+          <td class="px-4 py-3 text-right">${b.profitLossYield ?? "-"}</td>
         </tr>`;
       }).join("");
 }
@@ -883,7 +900,7 @@ function renderCalculator() {
 }
 
 function renderStats() {
-  const targets = { "stat-community": 4000, "stat-portfolio": 18257.8 };
+  const targets = { "stat-community": 4000, "stat-portfolio": portfolioInvestedTotal() };
   const suffixes = { "stat-community": "+", "stat-portfolio": " MDL" };
   Object.entries(targets).forEach(([id, target]) => {
     const value = id === "stat-portfolio" ? target : Math.floor(target);
@@ -901,6 +918,7 @@ function renderIncomeCoverageCalculator() {
     Number(stock.quantity) > 0 && Number(stock.avgPrice) > 0 && Number(stock.divNet) > 0
   );
   const bondYields = (portfolioData.bonds || [])
+    .filter(bond => bond.yield !== null && bond.yield !== undefined && bond.yield !== "")
     .map(bond => Number(bond.yield))
     .filter(rate => Number.isFinite(rate) && rate >= 0);
 
@@ -963,7 +981,7 @@ function renderIncomeCoverageCalculator() {
 }
 
 function animateStats() {
-  const targets = { "stat-community": 4000, "stat-portfolio": 18257.8 };
+  const targets = { "stat-community": 4000, "stat-portfolio": portfolioInvestedTotal() };
   const suffixes = { "stat-community": "+", "stat-portfolio": " MDL" };
   Object.entries(targets).forEach(([id, target]) => {
     const el = document.getElementById(id);
