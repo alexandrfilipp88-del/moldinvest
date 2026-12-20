@@ -899,7 +899,7 @@ function renderCalculator() {
 }
 
 function renderStats() {
-  const targets = { "stat-community": 4000, "stat-portfolio": portfolioInvestedTotal() };
+  const targets = { "stat-community": 5000, "stat-portfolio": portfolioInvestedTotal() };
   const suffixes = { "stat-community": "+", "stat-portfolio": " MDL" };
   Object.entries(targets).forEach(([id, target]) => {
     const value = id === "stat-portfolio" ? target : Math.floor(target);
@@ -980,7 +980,7 @@ function renderIncomeCoverageCalculator() {
 }
 
 function animateStats() {
-  const targets = { "stat-community": 4000, "stat-portfolio": portfolioInvestedTotal() };
+  const targets = { "stat-community": 5000, "stat-portfolio": portfolioInvestedTotal() };
   const suffixes = { "stat-community": "+", "stat-portfolio": " MDL" };
   Object.entries(targets).forEach(([id, target]) => {
     const el = document.getElementById(id);
