@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-20",
   "stocks": [
     {
       "ticker": "ENGB",
@@ -38,10 +38,10 @@
       "invested": 4150,
       "commission": 333.68,
       "cost": 4483.68,
-      "divGross": 1645.2,
-      "divTaxes": 98.72,
-      "divNet": 1546.48,
-      "divYield": 0.3726
+      "divGross": 1945.5,
+      "divTaxes": 116.74,
+      "divNet": 1828.76,
+      "divYield": 0.4407
     },
     {
       "ticker": "FRAN",
@@ -52,10 +52,10 @@
       "invested": 470,
       "commission": 254,
       "cost": 724,
-      "divGross": 134.76,
-      "divTaxes": 8.08,
-      "divNet": 126.68,
-      "divYield": 0.2695
+      "divGross": 187.18,
+      "divTaxes": 11.23,
+      "divNet": 175.95,
+      "divYield": 0.3744
     },
     {
       "ticker": "MAIB",
@@ -80,10 +80,10 @@
       "invested": 2655,
       "commission": 636.97,
       "cost": 3291.97,
-      "divGross": 435.02,
-      "divTaxes": 24.62,
-      "divNet": 410.4,
-      "divYield": 0.1546
+      "divGross": 622.27,
+      "divTaxes": 35.86,
+      "divNet": 586.41,
+      "divYield": 0.2209
     },
     {
       "ticker": "FLCA",
